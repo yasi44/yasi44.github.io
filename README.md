@@ -2,7 +2,7 @@
 
 ## LLM LangChain 
 
-#### [](https://github.com/yasi44/Multi_Agents-Supplier-Buyer-Documents-Cross-Check)
+#### [ShopTune: Multi-Task LLM Fine-Tuning for E-Commerce](https://github.com/yasi44/Multi_Agents-Supplier-Buyer-Documents-Cross-Check)
 - Fine-tuned an open-weight LLM (Qwen2.5-7B) with QLoRA/PEFT and DPO (Hugging Face TRL) to handle product attribute extraction, search relevance grading and hallucination-free grounded Q&A, using teacher-distilled synthetic data, NLI filtering and DVC-versioned datasets. Beat zero-shot, few-shot RAG and DeBERTa baselines with a bootstrap-CI evaluation harness.
 - Deployed the AWQ-quantized model on vLLM with JSON-guided decoding behind a FastAPI service (pgvector retrieval, Redis caching, prompt-injection guard), tracked with MLflow, monitored with Prometheus/Grafana, and shipped via Docker and GitHub Actions CI with an automated regression gate.
 
