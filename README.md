@@ -2,16 +2,20 @@
 
 ## LLM LangChain 
 
+#### [](https://github.com/yasi44/Multi_Agents-Supplier-Buyer-Documents-Cross-Check)
+- Fine-tuned an open-weight LLM (Qwen2.5-7B) with QLoRA/PEFT and DPO (Hugging Face TRL) to handle product attribute extraction, search relevance grading and hallucination-free grounded Q&A, using teacher-distilled synthetic data, NLI filtering and DVC-versioned datasets. Beat zero-shot, few-shot RAG and DeBERTa baselines with a bootstrap-CI evaluation harness.
+- Deployed the AWQ-quantized model on vLLM with JSON-guided decoding behind a FastAPI service (pgvector retrieval, Redis caching, prompt-injection guard), tracked with MLflow, monitored with Prometheus/Grafana, and shipped via Docker and GitHub Actions CI with an automated regression gate.
+
 #### [Multi-Agents Supplier–Buyer Document Cross-Check Platform ](https://github.com/yasi44/Multi_Agents-Supplier-Buyer-Documents-Cross-Check)
-SupplierBuyerDocumentsCrossCheck is a multi-agent document validation platform using LangChain, FastAPI, Celery, Redis, PostgreSQL/pgvector, React/TypeScript, Docker, and Google Kubernetes Engine to cross-check supplier documents against purchase orders and goods receipts.
-Automated extraction, deduplication, document matching, exception detection, and human-in-the-loop approvals; the pipeline processed 155 files into 30 shipment packs, achieving 100% detection of planted exceptions with end-to-end unit and integration test coverage.
+- SupplierBuyerDocumentsCrossCheck is a multi-agent document validation platform using LangChain, FastAPI, Celery, Redis, PostgreSQL/pgvector, React/TypeScript, Docker, and Google Kubernetes Engine to cross-check supplier documents against purchase orders and goods receipts.
+- Automated extraction, deduplication, document matching, exception detection, and human-in-the-loop approvals; the pipeline processed 155 files into 30 shipment packs, achieving 100% detection of planted exceptions with end-to-end unit and integration test coverage.
 
 #### [ALS Resume–job matching](https://github.com/ALS-MDS2026/ALS-LLM-project)
-Resume–job matching Package.
-Ranking candidates against job descriptions using lexical and semantic retrieval, fusion methods, and an advisory anti-gaming layer.
+- Resume–job matching Package.
+- Ranking candidates against job descriptions using lexical and semantic retrieval, fusion methods, and an advisory anti-gaming layer.
 
 #### [Amazon Beauty Assistant](https://github.com/UBC-MDS/DSCI_575_project_yasieft_purityj)
-Amazon Beauty Assistant is a context-aware product search and recommendation system that retrieves relevant Amazon beauty products from natural language queries and generates grounded answers using a large language model. 
+- Amazon Beauty Assistant is a context-aware product search and recommendation system that retrieves relevant Amazon beauty products from natural language queries and generates grounded answers using a large language model. 
 
 Here we used:
 - BM25 index    +    FAISS index
